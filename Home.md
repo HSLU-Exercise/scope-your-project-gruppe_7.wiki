@@ -1,7 +1,5 @@
 <h1 align="center">🚀 <b>Scope Your Project – Gruppe 7</b></h1>
 
-
-
 <h2 align="center">🌀 <span style="color:#00b3ff"><b>Release & Change Management</b></span></h2>
 
 <p align="center">
