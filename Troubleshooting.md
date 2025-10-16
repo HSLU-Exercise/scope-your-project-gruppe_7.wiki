@@ -1,6 +1,6 @@
 # 🛠 Troubleshooting
 
-**Zweck:**  
+### 🎯 Zweck  
 Diese Seite hilft bei der Behebung häufiger Probleme im Projekt *scope-your-project-gruppe-7*.  
 Sie enthält bekannte Fehler, deren Ursachen und mögliche Lösungen — insbesondere beim **Setup**, **Deployment** und bei der **Automatisierung von Releases** (*Release & Change Management*).
 
