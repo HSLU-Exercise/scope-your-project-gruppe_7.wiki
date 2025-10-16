@@ -1,8 +1,6 @@
 <h1 align="center">🚀 <b>Scope Your Project – Gruppe 7</b></h1>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/HSLU-Exercise/scope-your-project-gruppe_7/main/docs/images/scope-g7-logo.png" width="160" alt="Scope G7 Logo"/>
-</p>
+
 
 <h2 align="center">🌀 <span style="color:#00b3ff"><b>Release & Change Management</b></span></h2>
 
