@@ -8,6 +8,7 @@ Dieses Projekt behandelt den gesamten Lebenszyklus von Software-Releases –
 von der Versionierung über automatisierte Release-Prozesse  
 bis hin zu Change-Control-Mechanismen und Deployment-Strategien.
 </p>
+
 ---
 
 ## 🎯 Zielsetzung
