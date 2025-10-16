@@ -1,16 +1,23 @@
-# 🚀 Scope Your Project – Gruppe 7
+<h1 align="center">🚀 <b>Scope Your Project – Gruppe 7</b></h1>
 
-Willkommen im **Wiki** der Gruppe 7 des Moduls _Scope Your Project (HSLU)_.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/HSLU-Exercise/scope-your-project-gruppe_7/main/docs/images/scope-g7-logo.png" width="160" alt="Scope G7 Logo"/>
+</p>
 
-Unser Projektthema:  
-**🌀 Release & Change Management**  
-Dieses Projekt behandelt den gesamten Lebenszyklus von Software-Releases – von der Versionierung über automatisierte Release-Prozesse bis hin zu Change-Control-Mechanismen und Deployment-Strategien.
+<h2 align="center">🌀 <span style="color:#00b3ff"><b>Release & Change Management</b></span></h2>
+
+<p align="center">
+Dieses Projekt behandelt den gesamten Lebenszyklus von Software-Releases –  
+von der Versionierung über automatisierte Release-Prozesse  
+bis hin zu Change-Control-Mechanismen und Deployment-Strategien.
+</p>
 
 ---
 
 ## 🎯 Zielsetzung
 
-Das Ziel ist es, eine strukturierte und nachvollziehbare Dokumentation zum Thema **Release & Change Management** zu erstellen.  
+Das Ziel ist es, eine strukturierte und nachvollziehbare Dokumentation zum Thema  
+**Release & Change Management** zu erstellen.  
 Dabei wird demonstriert, wie Teams Software-Releases effizient planen, dokumentieren und verwalten können.
 
 Im Fokus stehen:
@@ -39,7 +46,8 @@ und **externe Services** – miteinander interagieren.
 
 ```mermaid
 graph LR
-  A[Frontend / UI] -->|HTTP / REST| B(API / Backend)
-  B -->|SQL / ORM| C[(Datenbank)]
-  B -->|API Calls| D[Externe Services]
+  A[🟦 Frontend / UI] -->|HTTP / REST| B[🟩 API / Backend]
+  B -->|SQL / ORM| C[(🟨 Datenbank)]
+  B -->|API Calls| D[🟥 Externe Services]
+
 
