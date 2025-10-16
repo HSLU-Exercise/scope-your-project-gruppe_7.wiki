@@ -1,6 +1,10 @@
-<h1 align="center">🚀 <b>Scope Your Project – Gruppe 7</b></h1>
+<p align="center" style="margin-bottom:0;">
+  <span style="font-size: 42px; font-weight: bold;">🚀 Scope Your Project – Gruppe 7</span>
+</p>
 
-<h2 align="center">🌀 <span style="color:#00b3ff"><b>Release & Change Management</b></span></h2>
+<p align="center" style="font-size: 28px; font-weight: bold; color:#00b3ff; margin-top: 0;">
+  🌀 Release & Change Management
+</p>
 
 <p align="center">
 Dieses Projekt behandelt den gesamten Lebenszyklus von Software-Releases –  
