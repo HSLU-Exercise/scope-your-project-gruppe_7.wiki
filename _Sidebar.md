@@ -7,11 +7,11 @@
   - [[Getting Started]]
   - [[Glossary]]
 
-- 🧠 **Technik**
+- 🧱 **Technik**
   - [[Architecture]]
   - [[Release & Change Management]]
 
-- 🛠️ **Support**
+- 🛟 **Support**
   - [[Troubleshooting]]
   - [[Contributing]]
 
