@@ -1,9 +1,6 @@
-<p align="center" style="margin-bottom:0;">
-  <span style="font-size: 42px; font-weight: bold;">🚀 Scope Your Project – Gruppe 7</span>
-</p>
-
-<p align="center" style="font-size: 28px; font-weight: bold; color:#00b3ff; margin-top: 0;">
-  🌀 Release & Change Management
+<p align="center">
+  <strong style="font-size:32px;">🚀 Scope Your Project – Gruppe 7</strong><br>
+  <span style="font-size:20px;">🌀 <b>Release & Change Management</b></span>
 </p>
 
 <p align="center">
@@ -11,7 +8,6 @@ Dieses Projekt behandelt den gesamten Lebenszyklus von Software-Releases –
 von der Versionierung über automatisierte Release-Prozesse  
 bis hin zu Change-Control-Mechanismen und Deployment-Strategien.
 </p>
-
 ---
 
 ## 🎯 Zielsetzung
