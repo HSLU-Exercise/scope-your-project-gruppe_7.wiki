@@ -18,7 +18,7 @@ und wie du die Umgebung für Entwicklung, Test und Deployment vorbereitest.
 
 ---
 
-## 🧩 Klonen & Setup
+## 🧬 Klonen & Setup
 
 Führe die folgenden Befehle im Terminal aus, um das Projekt lokal einzurichten:
 
