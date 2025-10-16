@@ -24,7 +24,7 @@ Im Fokus stehen:
 
 ---
 
-## 🧭 Inhalte
+## Inhalte
 
 - [Getting Started](./Getting-Started)
 - [Architecture](./Architecture)
@@ -35,7 +35,7 @@ Im Fokus stehen:
 
 ---
 
-## 🧩 Überblick (Systemarchitektur)
+##  Überblick (Systemarchitektur)
 
 Das folgende Diagramm zeigt die grundlegende **Systemarchitektur** unseres Projekts.  
 Es visualisiert, wie die Hauptkomponenten – **Frontend/UI**, **API / Backend**, **Datenbank**  
