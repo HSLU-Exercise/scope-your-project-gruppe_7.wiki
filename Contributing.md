@@ -1,6 +1,6 @@
 # 🤝 Contributing
 
-**Zweck:**  
+### 🎯 Zweck  
 Diese Seite beschreibt, wie Teammitglieder zum Projekt *scope-your-project-gruppe-7* beitragen können.  
 Sie definiert gemeinsame Standards für **Branches**, **Commits**, **Pull Requests** und **Code-Reviews**  
 — angepasst an unser Projektthema *Release & Change Management*.
