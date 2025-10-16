@@ -14,7 +14,7 @@ Dadurch wird gewährleistet, dass jedes Release stabil, rückverfolgbar und tech
 
 Im Fokus stehen:
 - 🔁 **Kontrollierte Änderungen:** Minimierung von Risiken bei neuen Deployments  
-- 🧩 **Automatisierte Prozesse:** Reduktion manueller Fehlerquellen  
+- 🤖 **Automatisierte Prozesse:** Reduktion manueller Fehlerquellen  
 - 📈 **Nachvollziehbarkeit:** Jede Änderung ist dokumentiert, versioniert und getestet  
 
 ---
@@ -49,7 +49,7 @@ von [Keep a Changelog](https://keepachangelog.com/de/1.1.0/) und folgt dem Schem
 - **Fixed:** Fehlerbehebungen  
 - **Removed / Deprecated:** Veraltete oder entfernte Funktionen  
 
-> 💡 **Tipp:**  
+> 🚩 **Tipp:**  
 > Änderungen sollten bereits beim Commit mit passenden Keywords (`Added`, `Changed`, `Fixed` …) dokumentiert werden.
 
 ### 🗓️ Release Scheduling  
