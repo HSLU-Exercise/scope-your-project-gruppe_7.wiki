@@ -74,9 +74,9 @@ git push
 > Manuelle Änderungen an dieser Datei sind **nicht nötig** und können zu Konflikten führen.  
 > Wenn das Problem weiterhin besteht, überprüfe:  
 > 
-> • 🪄 **die Berechtigungen des Repository-Tokens (`RELEASE_TOKEN`)**  
-> • 🧩 **ob der Workflow auf dem richtigen Branch (z. B. `main`) läuft**  
-> • ⚙️ **und ob der `release-please`-Workflow erfolgreich abgeschlossen wurde**
+> •  **die Berechtigungen des Repository-Tokens (`RELEASE_TOKEN`)**  
+> •  **ob der Workflow auf dem richtigen Branch (z. B. `main`) läuft**  
+> •  **und ob der `release-please`-Workflow erfolgreich abgeschlossen wurde**
 
 ---
 
