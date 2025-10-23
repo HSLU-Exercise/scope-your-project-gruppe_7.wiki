@@ -103,4 +103,4 @@ Automatisches Deployment über GitHub Actions nach erfolgreichem Testlauf.
 ### 🧪 Automation  
 **Definition:** Einsatz von Skripten und Tools, um wiederkehrende Aufgaben (z. B. Testing, Release Notes, Deployments) automatisch auszuführen.  
 **Beispiel:**  
-Automatische Erstellung von `CHANGELOG.md` beim Push eines neuen Tags.
+Automatische Erstellung und Aktualisierung des `CHANGELOG.md` sowie Generierung neuer Releases über **release-please** (GitHub Action).
