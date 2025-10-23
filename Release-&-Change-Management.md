@@ -56,7 +56,7 @@ Die Struktur basiert auf [Keep a Changelog](https://keepachangelog.com/de/1.1.0/
 
 ### 🗓️ Release Scheduling
 - 🔁 Integrationstests laufen automatisch auf dem Main-Branch
-- 🧱 Regelmäßige stabile Releases werden automatisch erstellt
+- 🧱 Regelmässige stabile Releases werden automatisch erstellt
 - 🛠️ Hotfix-Releases können bei Bedarf manuell ausgelöst werden
 
 ---
